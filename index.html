@@ -380,6 +380,22 @@ footer{border-top:1px solid var(--border-soft);padding:30px 0;margin-top:20px}
 }
 .toast.show{transform:translate(-50%,0);opacity:1;visibility:visible}
 
+/* Motion: only when the visitor allows it (static for reduced motion and for the PDF) */
+@media (prefers-reduced-motion:no-preference){
+  .hero::after{animation:glow-drift 18s ease-in-out infinite alternate}
+  .hero h1 .accent{background-image:linear-gradient(100deg,var(--accent) 0%,var(--sage) 45%,var(--accent) 90%);background-size:220% 100%;animation:accent-shine 7s ease-in-out infinite alternate}
+  .section-head.reveal .section-tag::before{width:0;transition:width .8s cubic-bezier(.2,.7,.3,1) .2s}
+  .section-head.reveal.in-view .section-tag::before{width:26px}
+  .timeline::before{transform:scaleY(0);transform-origin:top;transition:transform 1.6s cubic-bezier(.2,.7,.3,1)}
+  .timeline.drawn::before{transform:scaleY(1)}
+  .job.reveal::before{transform:scale(0);transition:transform .5s cubic-bezier(.3,1.6,.5,1) .3s}
+  .job.reveal.in-view::before{transform:scale(1)}
+  .btn-download svg{transition:transform .25s ease}
+  .btn-download:hover svg{transform:translateY(2px)}
+}
+@keyframes glow-drift{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(5%,3%,0) scale(1.08)}}
+@keyframes accent-shine{0%{background-position:0% 50%}100%{background-position:100% 50%}}
+
 /* ============================================================
    6. REVEAL ANIMATION
    ============================================================ */
@@ -1210,6 +1226,12 @@ footer{border-top:1px solid var(--border-soft);padding:30px 0;margin-top:20px}
     });
   }, { threshold:.12, rootMargin:"0px 0px -40px 0px" });
   document.querySelectorAll(".reveal").forEach(function(el){ revealer.observe(el); });
+
+  /* ---------- timeline line draws in ---------- */
+  var timeline = document.querySelector(".timeline");
+  if (timeline) new IntersectionObserver(function(entries, obs){
+    entries.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add("drawn"); obs.unobserve(en.target); } });
+  }, { threshold:.05 }).observe(timeline);
 
   /* ---------- counters ---------- */
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
