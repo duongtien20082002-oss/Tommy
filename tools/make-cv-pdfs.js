@@ -83,8 +83,6 @@ const server = http.createServer((req, res) => {
         .reveal{opacity:1!important;transform:none!important}
         .nav,.progress,.totop,.toast{display:none!important}
         body{background:#fff!important}
-        .section{padding:34px 0!important}
-        .hero{padding-top:24px!important}
       `,
     });
     await page.waitForTimeout(900);
