@@ -538,7 +538,12 @@ footer{border-top:1px solid var(--border-soft);padding:30px 0;margin-top:20px}
   .edu li{font-size:11.5px}
   #education .card{padding:10px 14px}
   .cert{margin-top:8px;padding-top:8px;gap:10px}
-  .cert-next{margin-top:6px;padding-top:6px}
+  #education .card{display:grid;grid-template-columns:repeat(3,1fr);column-gap:12px}
+  #education .edu{grid-column:1/-1}
+  .cert-next{margin-top:8px;padding-top:8px}
+  .cert{align-items:flex-start;gap:8px}
+  .cert-body{min-width:0}
+  .cert-link{flex-basis:100%;padding-left:36px}
   .cert-mark{width:28px;height:28px;border-radius:8px}
   .cert-mark svg{width:15px;height:15px}
   .cert-body b{font-size:12.5px}
@@ -631,7 +636,7 @@ footer{border-top:1px solid var(--border-soft);padding:30px 0;margin-top:20px}
         </span>
         <a class="meta-pill" href="#education">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m9 8.8 2 2 3.6-3.6M8.5 14.2 7 22l5-2.6 5 2.6-1.5-7.8"/></svg>
-          <span data-i18n="hero.cert">Google Ads Apps &amp; Measurement Certified</span>
+          <span data-i18n="hero.cert">3 Google certifications</span>
         </a>
         <a class="meta-pill pdf-only" href="mailto:duongtien20082002@gmail.com">duongtien20082002@gmail.com</a>
         <a class="meta-pill pdf-only" href="tel:+84972965607">0972965607</a>
@@ -905,6 +910,11 @@ footer{border-top:1px solid var(--border-soft);padding:30px 0;margin-top:20px}
         <div class="cert-body"><b>Google Ads Measurement Certification</b><span data-i18n="cert.meta">Google · Issued Dec 13, 2026 · Valid until Dec 13, 2027</span></div>
         <a class="cert-link" href="assets/cert-google-ads-measurement.pdf" target="_blank" rel="noopener" data-i18n="cert.view">View certificate</a>
       </div>
+      <div class="cert cert-next">
+        <span class="cert-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M4 2.6 13.6 12 4 21.4c-.4-.2-.6-.6-.6-1.1V3.7c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m16.9 8.7 3.3 1.9c1 .6 1 2.2 0 2.8l-3.3 1.9-3.3-3.3z"/><path fill="#4285F4" d="M4 2.6c.3-.2.8-.2 1.2 0l11.7 6.1-3.3 3.3z"/><path fill="#EA4335" d="m13.6 12 3.3 3.3-11.7 6.1c-.4.2-.9.2-1.2 0z"/></svg></span>
+        <div class="cert-body"><b>Google Play Store Listing Certificate</b><span data-i18n="cert.meta2">Google Play Academy · Issued Dec 13, 2026 · Valid until Dec 13, 2029</span></div>
+        <a class="cert-link" href="assets/cert-google-play-store-listing.pdf" target="_blank" rel="noopener" data-i18n="cert.view">View certificate</a>
+      </div>
     </div>
   </div>
 </section>
@@ -1043,7 +1053,7 @@ footer{border-top:1px solid var(--border-soft);padding:30px 0;margin-top:20px}
       "sk.g3.d":"Producing and coordinating multi-format creative, fast enough for continuous testing.","sk.g4.d":"Working across teams and markets, with large budgets and multiple campaigns at once.",
       "sk.t.structure":"Campaign Structure","sk.t.audience":"Audience Research","sk.t.creative":"Creative Testing","sk.t.funnel":"Funnel Optimization",
       "sk.t.copy":"Ad Copywriting","sk.t.brief":"UGC Creative Brief","sk.t.team":"Cross-functional Collaboration","sk.t.time":"Time Management &amp; Deadlines","sk.t.problem":"Problem Solving","sk.t.comm":"Communication &amp; Reporting","sk.t.localize":"Creative Localization","sk.t.data":"Data-driven Decisions","sk.t.multi":"Managing Multiple Campaigns",
-      "ed.tag":"Education · Certification","ed.title":"Degree and certification","hero.cert":"Google Ads Apps & Measurement Certified","cert.meta":"Google · Issued Dec 13, 2026 · Valid until Dec 13, 2027","cert.view":"View certificate","ed.year":"3 years","ed.major":"Digital Marketing",
+      "ed.tag":"Education · Certification","ed.title":"Degree and certification","hero.cert":"3 Google certifications","cert.meta":"Google · Issued Dec 13, 2026 · Valid until Dec 13, 2027","cert.meta2":"Google Play Academy · Issued Dec 13, 2026 · Valid until Dec 13, 2029","cert.view":"View certificate","ed.year":"3 years","ed.major":"Digital Marketing",
       "ed.b1":"Bachelor's degree in Digital Marketing","ed.b2":"Graduation classification: Good",
       "ct.tag":"Contact","ct.title":"Let's talk User Acquisition",
       "ct.blurb":"Open to conversations about User Acquisition, Performance Marketing and collaboration. Feel free to reach out — I usually reply quickly.",
@@ -1104,7 +1114,7 @@ footer{border-top:1px solid var(--border-soft);padding:30px 0;margin-top:20px}
       "sk.g3.d":"Tự sản xuất và điều phối creative đa định dạng, đủ nhanh cho việc test liên tục.","sk.g4.d":"Phối hợp giữa các phòng ban, làm việc với ngân sách lớn và nhiều chiến dịch song song.",
       "sk.t.structure":"Cấu trúc chiến dịch","sk.t.audience":"Nghiên cứu đối tượng","sk.t.creative":"Test creative","sk.t.funnel":"Tối ưu phễu chuyển đổi",
       "sk.t.copy":"Viết nội dung quảng cáo","sk.t.brief":"Viết brief creative UGC","sk.t.team":"Phối hợp đa phòng ban","sk.t.time":"Quản lý thời gian &amp; deadline","sk.t.problem":"Giải quyết vấn đề","sk.t.comm":"Giao tiếp &amp; báo cáo","sk.t.localize":"Bản địa hóa creative theo thị trường","sk.t.data":"Ra quyết định dựa trên dữ liệu","sk.t.multi":"Quản lý nhiều chiến dịch song song",
-      "ed.tag":"Học vấn · Chứng chỉ","ed.title":"Bằng cấp và chứng chỉ","hero.cert":"Chứng chỉ Google Ads Apps & Measurement","cert.meta":"Google · Cấp ngày 13/12/2026 · Hiệu lực đến 13/12/2027","cert.view":"Xem chứng chỉ","ed.year":"3 năm","ed.major":"Digital Marketing",
+      "ed.tag":"Học vấn · Chứng chỉ","ed.title":"Bằng cấp và chứng chỉ","hero.cert":"3 chứng chỉ Google","cert.meta":"Google · Cấp ngày 13/12/2026 · Hiệu lực đến 13/12/2027","cert.meta2":"Google Play Academy · Cấp ngày 13/12/2026 · Hiệu lực đến 13/12/2029","cert.view":"Xem chứng chỉ","ed.year":"3 năm","ed.major":"Digital Marketing",
       "ed.b1":"Cử nhân ngành Digital Marketing","ed.b2":"Xếp loại tốt nghiệp: Khá",
       "ct.tag":"Liên hệ","ct.title":"Cùng trao đổi về thu hút người dùng",
       "ct.blurb":"Sẵn sàng trao đổi về thu hút người dùng, Marketing hiệu suất hoặc cơ hội hợp tác. Bạn cứ liên hệ nhé — tôi thường phản hồi nhanh.",
@@ -1165,7 +1175,7 @@ footer{border-top:1px solid var(--border-soft);padding:30px 0;margin-top:20px}
       "sk.g3.d":"自主制作并协调多格式素材，速度足以支撑持续测试。","sk.g4.d":"跨部门与跨市场协作，同时管理大预算与多个广告项目。",
       "sk.t.structure":"广告结构搭建","sk.t.audience":"受众研究","sk.t.creative":"素材测试","sk.t.funnel":"漏斗优化",
       "sk.t.copy":"广告文案撰写","sk.t.brief":"UGC 素材简报","sk.t.team":"跨部门协作","sk.t.time":"时间与截止日期管理","sk.t.problem":"问题解决","sk.t.comm":"沟通与汇报","sk.t.localize":"素材本地化","sk.t.data":"数据驱动决策","sk.t.multi":"多项目并行管理",
-      "ed.tag":"教育背景 · 认证","ed.title":"学历与认证","hero.cert":"Google Ads 应用广告与效果衡量认证","cert.meta":"Google · 2026 年 12 月 13 日颁发 · 有效期至 2027 年 12 月 13 日","cert.view":"查看证书","ed.year":"3 年","ed.major":"数字营销",
+      "ed.tag":"教育背景 · 认证","ed.title":"学历与认证","hero.cert":"3 项 Google 认证","cert.meta":"Google · 2026 年 12 月 13 日颁发 · 有效期至 2027 年 12 月 13 日","cert.meta2":"Google Play Academy · 2026 年 12 月 13 日颁发 · 有效期至 2029 年 12 月 13 日","cert.view":"查看证书","ed.year":"3 年","ed.major":"数字营销",
       "ed.b1":"数字营销专业学士学位","ed.b2":"毕业等级：良好",
       "ct.tag":"联系方式","ct.title":"聊聊用户获取吧",
       "ct.blurb":"欢迎就用户获取、效果营销或合作机会与我交流。随时联系我——我通常会很快回复。",
